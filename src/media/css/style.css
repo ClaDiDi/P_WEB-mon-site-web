@@ -1,6 +1,9 @@
 body {
     background-color: lightgray;
     margin: 0;
+    max-width: 2100px;
+    position: relative;
+    top: -70px;
 }
 
 a, h1, h2 {
@@ -19,11 +22,6 @@ header {
     z-index: 10;
 }
 
-main, footer {
-    position : relative;
-    top : -70px;
-}
-
 nav, nav a, nav ul {
     display: flex;
     align-items: center;
@@ -33,6 +31,12 @@ nav, nav a, nav ul {
 nav a {
     text-decoration: none;
     color: white;
+    transition: all 0.2s ease;
+}
+
+nav a:hover {
+    text-shadow: white 0px 0 10px;
+    transition: all 0.2s ease;
 }
 
 nav ul li {
@@ -50,7 +54,7 @@ nav ul li:last-child {
 
 .banniere {
     position: relative;
-    height: fit-content;
+    height: 100vh;
 }
 
 .banniere .titre {
@@ -66,12 +70,12 @@ nav ul li:last-child {
 
 .banniere img {
     width: 100%;
-    max-height: 500px;
+    height: 100vh;
 }
 
 .banniere .titre h1 {
     color: white;
-    font-size: 50px;
+    font-size: 60px;
     font-weight: 100;
     border-bottom: 1px solid white;
     margin: 0;
@@ -80,30 +84,36 @@ nav ul li:last-child {
 
 .banniere .titre p {
     color: white;
+    font-size: 20px;
 }
 
 .section-image {
     background-color: #B9CFDB;
-    padding: 50px 0 100px 0px;
+    padding: 80px 50px 140px 50px;
     display: flex;
     justify-content: center;
+    align-items: center;
 }
 
-.section-image-inner {
-    width: 80%;
+.section-image-conteneur {
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: fit-content;
 }
 
-.section-image h2 {
+.section-image-conteneur h2 {
     margin-top: 0;
-    margin-bottom: 50px;
+    margin-bottom: 60px;
 }
 
 .section-image-animaux {
     display: flex;
-    justify-content: space-between;
+    width: 100%;
+    justify-content: center;
     flex-wrap: wrap;
+    gap: 200px;
 }
 
 .section-image-animaux img {
@@ -111,19 +121,17 @@ nav ul li:last-child {
 }
 
 .section-texte {
-    display: flex;
+    position: relative;
     background-color: #97B1BF;
 }
 
-.section-texte img {
-    max-width: 40%;
-}
-
 .paragraphe {
+    position: absolute;
     display: flex;
     flex-direction: column;
     justify-content: center;
     padding: 0 10% 0 5%;
+    z-index: 10;
 }
 
 footer {
@@ -141,16 +149,13 @@ footer ul {
     list-style-type: none;
     display: flex;
     border-bottom: 1px solid white;
+    gap: 40px;
 }
 
 footer ul li a {
     text-decoration: none;
     font-family: "Commissioner", sans-serif;
     color: white;
-}
-
-footer ul li:first-child, footer ul li:nth-child(2) {
-    margin-right: 50px;
 }
 
 footer p {
