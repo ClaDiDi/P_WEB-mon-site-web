@@ -3,7 +3,7 @@ body {
     margin: 0;
 }
 
-a, h1 {
+a, h1, h2 {
     font-family: "Average Sans", sans-serif;
 }
 
@@ -12,11 +12,16 @@ p {
 }
 
 header {
-    background: linear-gradient(to bottom, rgba(52, 64, 70, 0.9) 0%, rgba(52, 64, 70, 0) 100%);
+    background: linear-gradient(to bottom, rgba(26, 50, 30, 1) 0%, rgba(26, 50, 30, 0) 100%);
     padding: 5px 20px;
     position: sticky;
     top: 0;
     z-index: 10;
+}
+
+main, footer {
+    position : relative;
+    top : -70px;
 }
 
 nav, nav a, nav ul {
@@ -45,6 +50,7 @@ nav ul li:last-child {
 
 .banniere {
     position: relative;
+    height: fit-content;
 }
 
 .banniere .titre {
@@ -73,5 +79,85 @@ nav ul li:last-child {
 }
 
 .banniere .titre p {
+    color: white;
+}
+
+.section-image {
+    background-color: #B9CFDB;
+    padding: 50px 0 100px 0px;
+    display: flex;
+    justify-content: center;
+}
+
+.section-image-inner {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+}
+
+.section-image h2 {
+    margin-top: 0;
+    margin-bottom: 50px;
+}
+
+.section-image-animaux {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.section-image-animaux img {
+    max-width: 350px;
+}
+
+.section-texte {
+    display: flex;
+    background-color: #97B1BF;
+}
+
+.section-texte img {
+    max-width: 40%;
+}
+
+.paragraphe {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 10% 0 5%;
+}
+
+footer {
+    background-color: #D19532;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+footer ul {
+    margin: 0;
+    padding: 40px 0 20px 0;
+    width: fit-content;
+    list-style-type: none;
+    display: flex;
+    border-bottom: 1px solid white;
+}
+
+footer ul li a {
+    text-decoration: none;
+    font-family: "Commissioner", sans-serif;
+    color: white;
+}
+
+footer ul li:first-child, footer ul li:nth-child(2) {
+    margin-right: 50px;
+}
+
+footer p {
+    margin: 0;
+    padding: 20px 0 40px 0;
+    display: flex;
+    justify-content: center;
+    font-family: "Commissioner", sans-serif;
     color: white;
 }
