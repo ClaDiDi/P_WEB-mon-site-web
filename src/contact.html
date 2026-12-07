@@ -6,23 +6,78 @@
     <meta name="author" content="Clarisse Dias">
     <meta name="copyright" content="© CC BY-NC-SA 4.0">
     <title>Contact - Grande Cariçaie</title>
-    <link src="media/css/style.css" rel="stylesheet">
+    <link href="media/css/style.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Average+Sans&family=Commissioner:wght@100..900&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
         <nav>
+            <a class="logo" href="index.html">
+                <img src="media/img/logo.png" alt="logo-paysage">
+                La Grande Cariçaie
+            </a>
             <ul>
-                <li><a href=""></a></li>
+                <li>
+                    <a href="index.html">Accueil</a>
+                </li>
+                <li>
+                    <a href="gallerie.html">Gallerie</a>
+                </li>
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
             </ul>
         </nav>
     </header>
 
-    <main>
+    <main class="main-contact">
+        <div class="contenu">
+            <section class="titre">
+                <h1>Contact</h1>
+                <p>Formulaire de contact</p>
+            </section>
+            <form action="#" method="POST">
+                <div class="form-row">
+                    <label for="nom-prenom">Nom et Prénom</label>
+                    <input type="text" id="nom-prenom" name="nom-prenom" placeholder="Nom Prénom">
+                </div>
 
+                <div class="form-row">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="nomprenom@gmail.com">
+                </div>
+                
+                <div class="form-row">
+                    <label for="sujet">Sujet</label>
+                    <input type="text" id="sujet" name="sujet" placeholder="Ex : Travaux d'entretien de la Cariçaie">
+                </div>
+                
+                <div class="form-row">
+                    <label for="message">Message</label>
+                    <textarea rows="4" id="message" name="message">Écrivez votre message ici ...</textarea>
+                </div>
+
+                <button type="submit">Envoyer</button>
+            </form>
+        </div>
+        <img class="fond-contact" src="media/img/grande-caricaie.jpg" alt="grande-caricaie">
     </main>
 
     <footer>
-
+        <ul>
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+            <li>
+                <a href="auteur.html">Auteur</a>
+            </li>
+            <li>
+                <a href="https://grande-caricaie.ch/fr/accueil/">Association de la Grande Cariçaie</a>
+            </li>
+        </ul>
+        <p>© CC BY-NC-SA 4.0</p>
     </footer>
 </body>
 </html>
