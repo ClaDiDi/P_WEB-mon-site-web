@@ -225,13 +225,22 @@ footer p {
 }
 
 /*Page Contact*/
+.main-contact {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.main-contact .contenu {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
 .contenu {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    position: absolute;
-    background-color: rgba(0, 0, 0, 0.5);
     width: 100%;
     height: 100%;
 }
@@ -311,8 +320,8 @@ button:hover {
     transition: all 0.2s ease;
 }
 
-.main-contact {
-    position: relative;
-    display: flex;
-    align-items: center;
+.main-galerie {
+    background-color: #678EA2;
 }
+
+
