@@ -5,8 +5,10 @@ body {
     position: relative;
 }
 
-a, h1, h2, h3 {
+a, h1, h2, h3, p {
     font-family: "Average Sans", sans-serif;
+    color: white;
+    font-weight: 400;
 }
 
 h3 {
@@ -25,7 +27,7 @@ p, label, textarea, ::placeholder, button {
 
 header {
     background: linear-gradient(to bottom, rgba(26, 50, 30, 1) 0%, rgba(26, 50, 30, 0) 100%);
-    padding: 5px 20px;
+    padding: 5px 40px;
     position: absolute;
     width: 100%;
     top: 0;
@@ -52,11 +54,10 @@ nav a:hover, footer ul li a:hover {
 
 nav ul li {
     list-style-type: none;
-    margin-right: 30px;
 }
 
-nav ul li:last-child {
-    margin-right: 0;
+nav ul {
+    gap: 30px;
 }
 
 .logo img {
@@ -123,6 +124,7 @@ section.images .main-width {
 .section-images img {
     max-width: 400px;
     border-radius: 35px;
+    border: 2px solid white;
 }
 
 .section-images {
@@ -132,18 +134,25 @@ section.images .main-width {
 
 .section-images div {
     position: relative;
-    max-width: 400px;
-    height: 400px;
+    max-width: 100%;
+    height: 100%;
     border-radius: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 0 30px;
 }
 
 .section-images div h3 {
+    width: 400px;
+    height: 400px;
+}
+
+.section-images div h3, .grid div h3 {
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    width: 100%;
-    height: 100%;
     color: white;
     background-color: rgba(0, 0, 0, 0.5);
     display: flex;
@@ -156,7 +165,7 @@ section.images .main-width {
     transition: all 0.3s ease;
 }
 
-.section-images div h3:hover {
+.section-images div h3:hover, .grid div h3:hover {
     opacity: 1;
 }
 
@@ -231,6 +240,10 @@ footer p {
     align-items: center;
 }
 
+.main-contact img {
+    width: 100%;
+}
+
 .main-contact .contenu {
     position: absolute;
     background-color: rgba(0, 0, 0, 0.5);
@@ -279,6 +292,7 @@ form {
     width: fit-content;
     padding: 50px;
     border-radius: 20px;
+    box-shadow:  rgba(0, 0, 0, 0.4) 0px 0 30px;;
 }
 
 .form-row {
@@ -289,7 +303,7 @@ form {
 .form-row label, button{
     font-size: 16px;
     color: white;
-    padding-bottom: 10px;
+    padding-bottom: 5px;
 }
 
 textarea, ::placeholder {
@@ -320,8 +334,57 @@ button:hover {
     transition: all 0.2s ease;
 }
 
+/*Page Galerie*/
 .main-galerie {
     background-color: #678EA2;
+    padding: 100px;
 }
 
+section.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+}
+
+section.grid img {
+    width: 350px;
+    border: 2px solid white;
+    border-radius: 35px;
+}
+
+.grid div {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    border-radius: 35px;
+    box-shadow:  rgba(0, 0, 0, 0.3) 0px 0 30px;;
+}
+
+.grid div h3 {
+    width: 350px;
+    height: 350px;
+}
+
+/*page auteur*/
+.contenu-auteur {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #4E6E7E;
+    max-width: 1100px;
+    border-radius: 20px;
+    box-shadow:  rgba(0, 0, 0, 0.5) 0px 0 30px;;
+}
+
+.contenu-auteur img {
+    width: 400px;
+    border-radius: 20px 0px 0px 20px;
+}
+
+.contenu-auteur div {
+    padding: 0px 70px;
+}
 
