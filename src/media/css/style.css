@@ -5,7 +5,7 @@ body {
     position: relative;
 }
 
-a, h1, h2, h3, p {
+a, h1, h2, h3 {
     font-family: "Average Sans", sans-serif;
     color: white;
     font-weight: 400;
@@ -26,12 +26,17 @@ p, label, textarea, ::placeholder, button {
 /*Header*/
 
 header {
-    background: linear-gradient(to bottom, rgba(26, 50, 30, 1) 0%, rgba(26, 50, 30, 0) 100%);
-    padding: 5px 40px;
-    position: absolute;
+    position: sticky;
     width: 100%;
+    height: 0;
     top: 0;
     z-index: 10;
+}
+
+nav {
+    background: linear-gradient(to bottom, rgba(26, 50, 30, 1) 0%, rgba(26, 50, 30, 0) 100%);
+    width: 100%;
+    padding: 5px 40px;
     box-sizing: border-box;
 }
 
@@ -44,6 +49,7 @@ nav, nav a, nav ul {
 nav a {
     text-decoration: none;
     color: white;
+    font-size: 18px;
     transition: all 0.2s ease;
 }
 
@@ -64,9 +70,42 @@ nav ul {
     margin-right: 20px;
 }
 
+/*footer*/
+footer {
+    background-color: #D19532;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+footer ul {
+    margin: 0;
+    padding: 40px 0 20px 0;
+    width: fit-content;
+    list-style-type: none;
+    display: flex;
+    border-bottom: 1px solid white;
+    gap: 40px;
+}
+
+footer ul li a {
+    text-decoration: none;
+    font-family: "Commissioner", sans-serif;
+    color: white;
+    transition: all 0.2s ease;
+}
+
+footer p {
+    margin: 0;
+    padding: 20px 0 40px 0;
+    display: flex;
+    justify-content: center;
+    font-family: "Commissioner", sans-serif;
+    color: white;
+}
 
 /*Main*/
-
 .banniere {
     position: relative;
     height: 100vh;
@@ -130,6 +169,7 @@ section.images .main-width {
 .section-images {
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
 }
 
 .section-images div {
@@ -170,7 +210,7 @@ section.images .main-width {
 }
 
 section.texte {
-    background-color: #81A1B1;
+    background-color: #678EA2;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -194,42 +234,6 @@ section.texte img {
 
 .paragraphe p {
     margin-bottom: 0;
-    color: white;
-}
-
-/*footer*/
-
-footer {
-    background-color: #D19532;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-}
-
-footer ul {
-    margin: 0;
-    padding: 40px 0 20px 0;
-    width: fit-content;
-    list-style-type: none;
-    display: flex;
-    border-bottom: 1px solid white;
-    gap: 40px;
-}
-
-footer ul li a {
-    text-decoration: none;
-    font-family: "Commissioner", sans-serif;
-    color: white;
-    transition: all 0.2s ease;
-}
-
-footer p {
-    margin: 0;
-    padding: 20px 0 40px 0;
-    display: flex;
-    justify-content: center;
-    font-family: "Commissioner", sans-serif;
     color: white;
 }
 
@@ -327,6 +331,7 @@ button {
     border: 1px solid white;
     border-radius: 15px;
     transition: all 0.2s ease;
+    cursor: pointer;
 }
 
 button:hover {
