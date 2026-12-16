@@ -9,10 +9,11 @@ a, h1, h2, h3 {
     font-family: "Average Sans", sans-serif;
     color: white;
     font-weight: 400;
+    text-decoration: none;
 }
 
 h3 {
-    font-size: 25px;
+    font-size: 27px;
 }
 
 h2 {
@@ -21,6 +22,7 @@ h2 {
 
 p, label, textarea, ::placeholder, button {
     font-family: "Commissioner", sans-serif;
+    color: white;
 }
 
 /*Header*/
@@ -188,7 +190,7 @@ section.images .main-width {
     height: 400px;
 }
 
-.section-images div h3, .grid div h3 {
+.section-images div h3, .grid div h2 {
     position: absolute;
     top: 50%;
     left: 50%;
@@ -205,7 +207,7 @@ section.images .main-width {
     transition: all 0.3s ease;
 }
 
-.section-images div h3:hover, .grid div h3:hover {
+.section-images div h3:hover, .grid div h2:hover {
     opacity: 1;
 }
 
@@ -368,7 +370,7 @@ section.grid img {
     box-shadow:  rgba(0, 0, 0, 0.3) 0px 0 30px;;
 }
 
-.grid div h3 {
+.grid div h2 {
     width: 350px;
     height: 350px;
 }
@@ -381,7 +383,7 @@ section.grid img {
     background-color: #4E6E7E;
     max-width: 1100px;
     border-radius: 20px;
-    box-shadow:  rgba(0, 0, 0, 0.5) 0px 0 30px;;
+    box-shadow: rgba(0, 0, 0, 0.5) 0px 0 30px;
 }
 
 .contenu-auteur img {
@@ -393,3 +395,11 @@ section.grid img {
     padding: 0px 70px;
 }
 
+.link-caricaie {
+    color:#D59F48;
+    transition: all 0.2s ease;
+}
+
+.link-caricaie:hover {
+    text-shadow: rgba(210, 151, 55) 0px 0 30px;
+}
