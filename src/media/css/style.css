@@ -3,6 +3,9 @@ body {
     margin: auto;
     max-width: 2100px;
     position: relative;
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
 }
 
 a, h1, h2, h3 {
@@ -17,7 +20,7 @@ h3 {
 }
 
 h2 {
-    font-size: 27px;
+    font-size: 30px;
 }
 
 p, label, textarea, ::placeholder, button {
@@ -70,6 +73,10 @@ nav ul {
 
 .logo img {
     margin-right: 20px;
+}
+
+main {
+    flex: 1;
 }
 
 /*footer*/
@@ -127,6 +134,7 @@ footer p {
 .banniere img {
     width: 100%;
     height: 100vh;
+    object-fit: cover;
 }
 
 .banniere .titre h1 {
@@ -136,11 +144,13 @@ footer p {
     border-bottom: 1px solid white;
     margin: 0;
     padding-bottom: 20px;
+    text-align: center;
 }
 
 .banniere .titre p {
     color: white;
     font-size: 20px;
+    text-align: center;
 }
 
 section.images {
@@ -170,8 +180,10 @@ section.images .main-width {
 
 .section-images {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-evenly;
     flex-wrap: wrap;
+    gap: 100px;
+    background-color: #4E6E7E;
 }
 
 .section-images div {
@@ -216,16 +228,17 @@ section.texte {
     display: flex;
     justify-content: center;
     align-items: center;
+    max-width: 100%;
 }
 
 section.texte img {
-    max-width: 100%;
+    max-width: 50%;
 }
 
 .paragraphe {
     display: flex;
     flex-direction: column;
-    margin: 0 10% 0 100px;
+    margin: 0 5%;
     max-width: 100%;
 }
 
@@ -240,7 +253,7 @@ section.texte img {
 }
 
 /*Page Contact*/
-.main-contact {
+.main-contact, .main-auteur {
     position: relative;
     display: flex;
     align-items: center;
@@ -248,9 +261,12 @@ section.texte img {
 
 .main-contact img {
     width: 100%;
+    height: calc(100vh - 160px);
+    min-height: 1000px;
+    object-fit: cover;
 }
 
-.main-contact .contenu {
+.main-contact .contenu, .main-auteur .contenu {
     position: absolute;
     background-color: rgba(0, 0, 0, 0.5);
 }
@@ -269,7 +285,7 @@ section.titre {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    width: 100%;
+    max-width: 100%;
     margin-bottom: 50px;
 }
 
@@ -287,6 +303,7 @@ section.titre h1 {
 
 section.titre p {
     color: white;
+    text-align: center;
 }
 
 form {
@@ -375,7 +392,15 @@ section.grid img {
     height: 350px;
 }
 
-/*page auteur*/
+/*Auteur*/
+.main-auteur .fond-contact {
+    object-fit: cover;
+    width: 100%;
+    width: 100%;
+    height: calc(100vh - 160px);
+    min-height: 1000px;
+}
+
 .contenu-auteur {
     display: flex;
     align-items: center;
@@ -387,7 +412,7 @@ section.grid img {
 }
 
 .contenu-auteur img {
-    width: 400px;
+    max-width: 400px;
     border-radius: 20px 0px 0px 20px;
 }
 
@@ -402,4 +427,102 @@ section.grid img {
 
 .link-caricaie:hover {
     text-shadow: rgba(210, 151, 55) 0px 0 30px;
+}
+
+
+/*Responsive*/
+/*Accueil*/
+@media screen and (max-width: 1430px) {
+	section.texte img {
+        display: none;
+    }
+
+    .paragraphe {
+        margin: 100px;
+    }
+}
+
+/*Galerie*/
+@media screen and (max-width: 1765px) {
+	.main-width h2 {
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 1332px) {
+    section.grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media screen and (max-width: 832px) {
+    section.grid {
+        grid-template-columns: 1fr;
+    }
+
+    .main-galerie section.titre h1 {
+        width: 300px;
+    }
+}
+
+/*Contact*/
+@media screen and (max-width: 564px) {
+    form {
+        padding: 20px;
+    }
+
+    .form-row input, textarea {
+        width: 250px;
+    }
+
+    .main-contact section.titre h1 {
+        width: 300px;
+    }
+}
+
+/*Auteur*/
+@media screen and (max-width: 1204px) {
+    .contenu-auteur {
+        display: flex;
+        flex-direction: column;
+        max-width: 700px;
+        padding: 70px 0px;
+        margin: 0px 50px;
+    }
+
+    .main-auteur .fond-contact {
+        min-height: 1610px;
+    }
+
+    .contenu-auteur img {
+        order: 1;
+        border-radius: 20px;
+        margin-top: 50px;
+    }
+
+    .contenu-auteur h2 {
+        margin-top: 0px;
+    }
+
+    .contenu-auteur p, .contenu-auteur h2 {
+        text-align: center;
+    }
+}
+
+
+
+/* PROBLÈME DE RESPONSIVE AU PASSAGE ENTRE tablette et téléphone*/
+@media screen and (max-width: 800px) {
+    .main-auteur .contenu {
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    .main-auteur .titre {
+        margin-top: 100px;
+    }
+
+    .contenu-auteur img {
+        display: none;
+    }
 }
