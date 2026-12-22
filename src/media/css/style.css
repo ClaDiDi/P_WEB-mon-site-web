@@ -509,9 +509,6 @@ section.grid img {
     }
 }
 
-
-
-/* PROBLÈME DE RESPONSIVE AU PASSAGE ENTRE tablette et téléphone*/
 @media screen and (max-width: 800px) {
     .main-auteur .contenu {
         display: flex;
